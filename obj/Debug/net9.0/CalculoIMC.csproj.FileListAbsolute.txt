@@ -1,0 +1,14 @@
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\bin\Debug\net9.0\CalculoIMC.exe
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\bin\Debug\net9.0\CalculoIMC.deps.json
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\bin\Debug\net9.0\CalculoIMC.runtimeconfig.json
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\bin\Debug\net9.0\CalculoIMC.dll
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\bin\Debug\net9.0\CalculoIMC.pdb
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\CalculoIMC.GeneratedMSBuildEditorConfig.editorconfig
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\CalculoIMC.AssemblyInfoInputs.cache
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\CalculoIMC.AssemblyInfo.cs
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\CalculoIMC.csproj.CoreCompileInputs.cache
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\CalculoIMC.dll
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\refint\CalculoIMC.dll
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\CalculoIMC.pdb
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\CalculoIMC.genruntimeconfig.cache
+D:\Usuario(nao apagar)\Documents\Programação\Back_End\C_Sharp\Pratice\CalculoIMC\obj\Debug\net9.0\ref\CalculoIMC.dll
